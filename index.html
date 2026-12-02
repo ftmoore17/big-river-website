@@ -103,6 +103,8 @@
   .btn.river:hover{background:var(--river-hover)}
   .btn.ghost{border:1.5px solid rgba(255,255,255,.85);color:#fff;background:transparent}
   .btn.ghost:hover{background:rgba(255,255,255,.12)}
+  .cta-btns{display:flex;gap:12px;flex-wrap:wrap}
+  @media (max-width:640px){ .cta-btns{flex-direction:column;align-items:stretch} .cta-btns .btn{text-align:center} }
 
   /* ---------- Hero ---------- */
   .hero{position:relative;color:#fff}
@@ -183,6 +185,7 @@
   @media (max-width:820px){
     .phase-grid,.curriculum{grid-template-columns:1fr}
     .program-facts{flex-direction:column}
+    .program-facts div{flex:0 0 auto}
     .program-facts div + div{border-left:0;border-top:1px solid var(--line)}
   }
 
@@ -253,7 +256,7 @@
   #page-home .card p{flex:none}
   #page-home .card .read{margin-top:auto}
   /* Perspectives page cards: same flex:1 growth stretched the date line and body, opening large gaps above the title and above the read link. Keep spacing tight and natural — no growing, no equal-height stretch. */
-  #page-perspectives .cards{align-items:start}
+  #page-perspectives .cards{grid-template-columns:1fr 1fr;align-items:start}
   #page-perspectives .card{justify-content:flex-start}
   #page-perspectives .card .date{flex:none}
   #page-perspectives .card h3{flex:none}
@@ -390,6 +393,7 @@
     .connect-photo{min-height:0;height:280px}
     .steps{grid-template-columns:1fr 1fr}
     .cards{grid-template-columns:1fr}
+    #page-perspectives .cards{grid-template-columns:1fr}
     .about{grid-template-columns:1fr}
     .partner-card{grid-template-columns:1fr;padding:30px 28px}
     .hero .wrap{padding-top:56px;padding-bottom:56px}
@@ -514,7 +518,7 @@
       <blockquote>“Nobody wants to be surveyed… <span class="gold">but everybody wants to be heard.”</span></blockquote>
       <p>No surveys here. Only carefully crafted, face-to-face interviews can reveal the nuanced truths behind client sentiment — the truths that standard survey-based research never detects. That's the Big River method, and it has been for over twenty years.</p>
       </div>
-      <img class="heard-photo" src="images/img-08.jpg" alt="Fred Moore, founder of Big River Strategic Advisors" />
+      <img class="heard-photo" src="images/fred-moore.jpg" alt="Fred Moore, founder of Big River Strategic Advisors" />
     </div>
   </section>
 
@@ -860,7 +864,7 @@
       <p class="kicker">The Firm</p>
       <h2 class="sec">From brand strategy to client intelligence</h2>
       <p class="intro">Big River began in 2001 as a strategic communications and branding firm, and the discipline of that work — research first, positioning grounded in what people actually say — carries straight into today's advisory practice. The focus narrowed over two decades to the insight Fred kept hearing from every kind of client: the relationships are the strategy. Big River Strategic Advisors is that insight, practiced full-time.</p>
-      <p><a class="btn river" href="#/what-we-do">See What We Do</a>&nbsp;&nbsp;<a class="btn river" href="#/connect" style="background:var(--gold)">Start a Conversation</a></p>
+      <p class="cta-btns"><a class="btn river" href="#/what-we-do">See What We Do</a><a class="btn river" href="#/connect" style="background:var(--gold)">Start a Conversation</a></p>
     </div>
   </section>
 </div>
@@ -1736,7 +1740,7 @@
 
   <section class="blk">
     <div class="wrap">
-      <div class="cards" style="grid-template-columns:1fr 1fr">
+      <div class="cards">
         <a class="card" href="#/client-intelligence-brief">
           <p class="date">November 2026</p>
           <h3>What Can MidLaw Learn from the Weil Ordeal?</h3>
